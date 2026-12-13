@@ -7,31 +7,37 @@
 >
 
 <url>
- <loc>https://gamejam.shaucky.cn</loc>
- <priority>0.3</priority>
- <changefreq>weekly</changefreq>
-</url>
-
-<url>
- <loc>https://dev.shaucky.cn/lang/actionscript.html</loc>
- <priority>0.3</priority>
- <changefreq>weekly</changefreq>
-</url>
-
-<url>
- <loc>https://dev.shaucky.cn/lang/csharp.html</loc>
- <priority>0.3</priority>
- <changefreq>weekly</changefreq>
-</url>
-
-<url>
- <loc>https://dev.shaucky.cn/lang</loc>
- <priority>0.3</priority>
- <changefreq>weekly</changefreq>
-</url>
-
-<url>
  <loc>https://dev.shaucky.cn/</loc>
+ <priority>0.3</priority>
+ <changefreq>weekly</changefreq>
+</url>
+
+<url>
+ <loc>https://dev.shaucky.cn/programing/</loc>
+ <priority>0.3</priority>
+ <changefreq>weekly</changefreq>
+</url>
+
+<url>
+ <loc>https://dev.shaucky.cn/programing/actionscript.html</loc>
+ <priority>0.3</priority>
+ <changefreq>weekly</changefreq>
+</url>
+
+<url>
+ <loc>https://dev.shaucky.cn/programing/csharp.html</loc>
+ <priority>0.3</priority>
+ <changefreq>weekly</changefreq>
+</url>
+
+<url>
+ <loc>https://dev.shaucky.cn/pet-grooming/</loc>
+ <priority>0.3</priority>
+ <changefreq>weekly</changefreq>
+</url>
+
+<url>
+ <loc>https://gamejam.shaucky.cn</loc>
  <priority>0.3</priority>
  <changefreq>weekly</changefreq>
 </url>
