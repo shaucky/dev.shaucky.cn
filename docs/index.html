@@ -58,12 +58,14 @@
             border-radius: 12px;
             padding: 1rem;
             background: linear-gradient(180deg,
-                    color-mix(in srgb, var(--brand) 14%, rgba(255, 255, 255, 0.04)),
-                    color-mix(in srgb, var(--brand2) 8%, rgba(255, 255, 255, 0.02)));
-            border: 1px solid rgba(255, 255, 255, 0.12);
+                    color-mix(in srgb, var(--brand) 24%, rgba(13, 20, 38, 0.94)),
+                    color-mix(in srgb, var(--brand2) 14%, rgba(9, 15, 30, 0.94)));
+            border: 1px solid rgba(255, 255, 255, 0.14);
             color: #fff;
             box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
             transition: transform .18s ease, box-shadow .18s ease;
+            -webkit-backdrop-filter: blur(4px);
+            backdrop-filter: blur(4px);
         }
     
         .nav-card:hover {
@@ -79,6 +81,114 @@
         .nav-card .desc {
             color: rgba(255, 255, 255, 0.9);
             font-size: .92rem;
+        }
+    
+        .nav-timeline {
+            --tl-line: 3.4rem;
+            --tl-rail: 4.2rem;
+            /* 晶紫（NGKC 证书封套色）与墨绿（学位证封套色） */
+            --tl-pet: #a06bf8;
+            --tl-dev: #24a06b;
+            position: relative;
+            max-width: 880px;
+            margin: 0 auto;
+            padding-left: var(--tl-rail);
+            /* 右侧留出等宽沟槽，让卡片区与标题同轴居中 */
+            padding-right: var(--tl-rail);
+            text-align: left;
+        }
+    
+        .nav-timeline::before {
+            content: '';
+            position: absolute;
+            left: calc(var(--tl-line) - 1px);
+            top: 1.1rem;
+            bottom: 1.1rem;
+            width: 2px;
+            border-radius: 2px;
+            background: linear-gradient(180deg,
+                    rgba(255, 255, 255, .06),
+                    var(--tl-pet),
+                    var(--tl-dev),
+                    rgba(255, 255, 255, .06));
+        }
+    
+        .nav-era {
+            --era: rgba(255, 255, 255, .72);
+            position: relative;
+        }
+    
+        .nav-era--pet {
+            --era: var(--tl-pet);
+        }
+    
+        .nav-era--dev {
+            --era: var(--tl-dev);
+        }
+    
+        .nav-era + .nav-era {
+            margin-top: 1.25rem;
+        }
+    
+        .nav-era__year {
+            position: absolute;
+            left: calc(-1 * var(--tl-rail));
+            top: 1.05rem;
+            width: 2.55rem;
+            text-align: right;
+            font-size: .88rem;
+            font-weight: 800;
+            letter-spacing: .04em;
+            line-height: 1;
+            color: var(--era);
+            text-shadow: 0 0 12px color-mix(in srgb, var(--era) 45%, transparent);
+        }
+    
+        .nav-era::before {
+            content: '';
+            position: absolute;
+            left: calc(-1 * var(--tl-rail) + var(--tl-line) - .35rem);
+            top: 1.14rem;
+            width: .7rem;
+            height: .7rem;
+            border-radius: 50%;
+            background: var(--era);
+            box-shadow: 0 0 0 3px color-mix(in srgb, var(--era) 28%, transparent), 0 0 12px color-mix(in srgb, var(--era) 60%, transparent);
+        }
+    
+        .nav-era__cards {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+    
+        .nav-era__cards--single {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    
+        .nav-era__cards > a {
+            display: block;
+        }
+    
+        .nav-era__cards .nav-card {
+            height: 100%;
+        }
+    
+        @media (max-width: 575.98px) {
+            .nav-timeline {
+                --tl-line: 2.6rem;
+                --tl-rail: 3.3rem;
+                padding-right: 0;
+            }
+    
+            .nav-era__year {
+                width: 2.1rem;
+                font-size: .74rem;
+            }
+    
+            .nav-era__cards {
+                grid-template-columns: minmax(0, 1fr);
+            }
         }
     
         #starfield {
@@ -116,43 +226,43 @@
             </div>
 
             <div class="user-select-none">
-                <div class="row row-cols-1 row-cols-sm-2 g-3 justify-content-start nav-grid"
-                    style="max-width:880px;margin:0 auto;">
-                    <div class="col">
-                        <a href="#" class="text-decoration-none">
-                            <div class="nav-card text-start">
-                                <div class="d-flex flex-column align-items-start gap-1">
-                                    <div class="title">宠物护理美容</div>
-                                    <div class="desc">该分区记录了我的宠物美容职业历程，TBC…</div>
+                <div class="nav-timeline">
+                    <section class="nav-era nav-era--pet">
+                        <div class="nav-era__year" aria-label="2026 年">2026</div>
+                        <div class="nav-era__cards nav-era__cards--single">
+                            <a href="#" class="text-decoration-none">
+                                <div class="nav-card text-start">
+                                    <div class="d-flex flex-column align-items-start gap-1">
+                                        <div class="title">宠物护理美容</div>
+                                        <div class="desc">该分区记录了我的宠物美容职业历程，TBC…</div>
+                                    </div>
                                 </div>
-                            </div>
-                        </a>
-                    </div>
+                            </a>
+                        </div>
+                    </section>
 
-                    <div class="col">
-                    </div>
-
-                    <div class="col">
-                        <a href="./programing/" class="text-decoration-none">
-                            <div class="nav-card text-start">
-                                <div class="d-flex flex-column align-items-start gap-1">
-                                    <div class="title">编程语言概览</div>
-                                    <div class="desc">该分区介绍了我最为熟悉的几门计算机编程语言</div>
+                    <section class="nav-era nav-era--dev">
+                        <div class="nav-era__year" aria-label="2016 年">2016</div>
+                        <div class="nav-era__cards">
+                            <a href="./programing/" class="text-decoration-none">
+                                <div class="nav-card text-start">
+                                    <div class="d-flex flex-column align-items-start gap-1">
+                                        <div class="title">编程语言概览</div>
+                                        <div class="desc">该分区介绍了我最为熟悉的几门计算机编程语言</div>
+                                    </div>
                                 </div>
-                            </div>
-                        </a>
-                    </div>
+                            </a>
 
-                    <div class="col">
-                        <a href="https://gamejam.shaucky.cn" class="text-decoration-none" rel="noopener noreferrer">
-                            <div class="nav-card text-start">
-                                <div class="d-flex flex-column align-items-start gap-1">
-                                    <div class="title">游戏创作活动</div>
-                                    <div class="desc">该分区展示了我在各种游戏创作活动中参与的游戏作品</div>
+                            <a href="https://gamejam.shaucky.cn" class="text-decoration-none" rel="noopener noreferrer">
+                                <div class="nav-card text-start">
+                                    <div class="d-flex flex-column align-items-start gap-1">
+                                        <div class="title">游戏创作活动</div>
+                                        <div class="desc">该分区展示了我在各种游戏创作活动中参与的游戏作品</div>
+                                    </div>
                                 </div>
-                            </div>
-                        </a>
-                    </div>
+                            </a>
+                        </div>
+                    </section>
                 </div>
             </div>
         </div>
