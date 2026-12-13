@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ActionScript：计算机语言概览 - Shaucky</title>
-  <meta name="description" content="包含对ActionScript语言的介绍，例如发展时间线和主要应用场景">
+  <meta name="description" content="包含对 ActionScript 语言的介绍，例如发展时间线和主要应用场景">
   <link rel="canonical" href="https://dev.shaucky.cn/programing/actionscript.html">
   <meta property="og:title" content="ActionScript：计算机语言概览">
   <meta property="og:description" content="交互媒体的启蒙者：动态、时间轴、事件流">
@@ -66,13 +66,13 @@
                     <i class="fa-solid fa-book-open me-2"></i>简介
                 </h3>
                 <div id="lang-overview" class="text-secondary" style="text-indent:2em;">
-                  ActionScript主要用于交互内容开发，现由Wipro维护。ActionScript具备完整的面向对象结构，适用于工程化开发，主要应用于大型网页游戏、富媒体交互课件、企业软件、动画软件、独立游戏等领域。核心环境AIR先后由Adobe、Harman和Wipro维护。
+                  ActionScript 主要用于交互内容开发，现由 Wipro 维护。ActionScript 具备完整的面向对象结构，适用于工程化开发，主要应用于大型网页游戏、富媒体交互课件、企业软件、动画软件、独立游戏等领域。核心环境 AIR 先后由 Adobe、Harman 和 Wipro 维护。
                 </div>
             </div>
             <div class="col-12 col-lg-5">
                 <div class="row g-3" id="lang-stats">
                   <div class="col-12 col-sm-6">
-                    <div class="stat"><p class="k mb-0">首次发布</p><p class="v mb-0">1997年</p></div>
+                    <div class="stat"><p class="k mb-0">首次发布</p><p class="v mb-0">1997 年</p></div>
                   </div>
                   <div class="col-12 col-sm-6">
                     <div class="stat"><p class="k mb-0">典型应用</p><p class="v mb-0">跨平台交互软件开发</p></div>
@@ -104,7 +104,7 @@
                   <span class="badge text-bg-light border" style="border-radius:999px;font-weight:800;">E4X</span>
                 </div>
 
-                <div class="mt-3 text-secondary" id="lang-notes" style="text-indent:2em;">从早期的Flash到后来的AIR，如果你尝试在这些平台进行开发，你会发现它们的核心思想是事件流。ActionScript几乎无处不用事件，这也是人机交互的一个特点，用户的每一次输入都可以视作一个事件，而媒体只需要对事件进行响应即可。当事件流足够合理之时，整个交互程序便架构完善了。</div>
+                <div class="mt-3 text-secondary" id="lang-notes" style="text-indent:2em;">从早期的 Flash 到后来的 AIR，如果你尝试在这些平台进行开发，你会发现它们的核心思想是事件流。ActionScript 几乎无处不用事件，这也是人机交互的一个特点，用户的每一次输入都可以视作一个事件，而媒体只需要对事件进行响应即可。当事件流足够合理之时，整个交互程序便架构完善了。</div>
             </div>
             
             <div class="col-12 col-lg-6">
@@ -133,15 +133,15 @@
             <i class="fa-solid fa-timeline me-2"></i>发展时间线
         </h3>
         <div class="timeline" id="lang-timeline">
-          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">1997</div><div class="tl-desc text-secondary">Flash 2.0附带了一个脚本功能，这使得动画可被控制，而非简单的线性时间轴。</div></div>
-          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">1999</div><div class="tl-desc text-secondary">到了Flash 4.0时期，这个脚本功能被正式称作Actions，并且具备了基本的程序结构语法。例如变量、条件语句、循环等。</div></div>
-          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2000</div><div class="tl-desc text-secondary">ActionScript 1.0推出，采用基于ECMAScript的原型编程，新增对on语句和onClipEvent语句的支持。它支持过程式编程和面向对象编程，作为Flash 5.0的一部分推出。</div></div>
-          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2002</div><div class="tl-desc text-secondary">此时虽然还叫做ActionScript 1.0，但是引入了新的事件侦听器模型，从而使程序能够以更灵活的条件进行异步编程。</div></div>
-          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2003</div><div class="tl-desc text-secondary">ActionScript 2.0引入了许多特性，知名的包括类相关能力，extends、implements等，以及变量的强类型声明，还有import语句等。ActionScript 2.0可以交叉编译为1.0的字节码，因此仍然向后兼容。</div></div>
-          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2007</div><div class="tl-desc text-secondary">ActionScript 3.0是一次大刀阔斧的更新，变成了完全的面向对象编程语言，强制使用package、class等结构。此外，定义了int和uint基元类型，引入了DOM3的事件模型和E4X的语法，并优化了性能。这些更改的代价是引入了新的虚拟机，ActionScript 3.0不再和ActionScript 1.0&2.0一起执行。</div></div>
-          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2008</div><div class="tl-desc text-secondary">这一年为ActionScript 3.0引入了Vector.&lt;T&gt;，作为泛型数组使用。这也是语言内唯一的泛型实现。同一年，AIR 1.0发布，标志着ActionScript从浏览器开发走向应用开发。</div></div>
-          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2022</div><div class="tl-desc text-secondary">ActionScript 3.1引入了空值合并运算符、可选链运算符以及逐字字符串等特性。同一时期，AIR 50.0发布。</div></div>
-          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2024</div><div class="tl-desc text-secondary">随着AIR 51.0发布，引入了单精度浮点数float。单精度浮点数占用双精度浮点数一半的内存，因此在性能需求高的场景下更具意义。</div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">1997</div><div class="tl-desc text-secondary">Flash 2.0 附带了一个脚本功能，这使得动画可被控制，而非简单的线性时间轴。</div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">1999</div><div class="tl-desc text-secondary">到了 Flash 4.0 时期，这个脚本功能被正式称作 Actions，并且具备了基本的程序结构语法。例如变量、条件语句、循环等。</div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2000</div><div class="tl-desc text-secondary">ActionScript 1.0 推出，采用基于 ECMAScript 的原型编程，新增对 on 语句和 onClipEvent 语句的支持。它支持过程式编程和面向对象编程，作为 Flash 5.0 的一部分推出。</div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2002</div><div class="tl-desc text-secondary">此时虽然还叫做 ActionScript 1.0，但是引入了新的事件侦听器模型，从而使程序能够以更灵活的条件进行异步编程。</div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2003</div><div class="tl-desc text-secondary">ActionScript 2.0 引入了许多特性，知名的包括类相关能力，extends、implements 等，以及变量的强类型声明，还有 import 语句等。ActionScript 2.0 可以交叉编译为 1.0 的字节码，因此仍然向后兼容。</div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2007</div><div class="tl-desc text-secondary">ActionScript 3.0 是一次大刀阔斧的更新，变成了完全的面向对象编程语言，强制使用 package、class 等结构。此外，定义了 int 和 uint 基元类型，引入了 DOM3 的事件模型和 E4X 的语法，并优化了性能。这些更改的代价是引入了新的虚拟机，ActionScript 3.0 不再和 ActionScript 1.0&2.0 一起执行。</div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2008</div><div class="tl-desc text-secondary">这一年为 ActionScript 3.0 引入了 Vector.&lt;T&gt;，作为泛型数组使用。这也是语言内唯一的泛型实现。同一年，AIR 1.0 发布，标志着 ActionScript 从浏览器开发走向应用开发。</div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2022</div><div class="tl-desc text-secondary">ActionScript 3.1 引入了空值合并运算符、可选链运算符以及逐字字符串等特性。同一时期，AIR 50.0 发布。</div></div>
+          <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2024</div><div class="tl-desc text-secondary">随着 AIR 51.0 发布，引入了单精度浮点数 float。单精度浮点数占用双精度浮点数一半的内存，因此在性能需求高的场景下更具意义。</div></div>
         </div>
     </div>
     
@@ -164,7 +164,7 @@
                 <ul class="mb-0" id="lang-ecosystem">
                   <li>AVM2 / Adobe AIR</li>
                   <li>Flash Player</li>
-                  <li>APM包管理器</li>
+                  <li>APM 包管理器</li>
                   <li>Starling</li>
                   <li>Adobe Animate</li>
                 </ul>
